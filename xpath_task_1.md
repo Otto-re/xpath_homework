@@ -1,0 +1,15 @@
+1 = //h1[@id='mainTitle']  
+2 = //nav//a[@href='#about']  
+3 = //nav//ul[@class='dropdown']//a[normalize-space()='Graphic Design']  
+4 = //h4[normalize-space()='Jane Smith']  
+5 = //h3[normalize-space()='SEO Services']/following-sibling::p[1]  
+6 = //section[@id='services']//div[@class='service-item']  
+7 = //form[@id='contactForm']//input[@type='email' and @id='email']  
+8 = //form[@id='contactForm']  
+9 = //footer//p  
+10 = (//section[@id='about']//div[@class='team']//h4)[1]  
+11 = (//section[@id='services']//div[@class='service-item']/p)[2]  
+12 = //section[@id='contact']//h2[normalize-space()='Contact Us']  
+13 = //nav//ul[@class='dropdown']//a  
+14 = //div[@class='team']//ul/li[1]  
+15 = //form[@id='contactForm']//input[@type='submit' and @value='Send Message']  
